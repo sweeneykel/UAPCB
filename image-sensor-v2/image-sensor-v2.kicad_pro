@@ -704,6 +704,12 @@
           "label": "Additional Notes",
           "name": "Additional Notes",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Onsemi Page",
+          "name": "Onsemi Page",
+          "show": false
         }
       ],
       "filter_string": "",

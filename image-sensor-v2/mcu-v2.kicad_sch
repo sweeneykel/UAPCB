@@ -31523,6 +31523,10 @@
 		(uuid "fd2a9b7d-7410-4d8d-a429-4f1e815752ce")
 	)
 	(no_connect
+		(at 194.31 85.09)
+		(uuid "05af92bf-fab1-4d2f-9f62-d8332e3a64a9")
+	)
+	(no_connect
 		(at 161.29 48.26)
 		(uuid "085714dc-740d-43b0-9136-c8b2f40adae8")
 	)
@@ -31547,8 +31551,16 @@
 		(uuid "2190155d-a243-454a-856c-35847cb49c33")
 	)
 	(no_connect
+		(at 194.31 80.01)
+		(uuid "26c288ec-94f2-44ca-8c24-117525cf9a1a")
+	)
+	(no_connect
 		(at 194.31 97.79)
 		(uuid "2ed0f049-4fd9-4261-a4a5-517c23d319b3")
+	)
+	(no_connect
+		(at 194.31 82.55)
+		(uuid "32d1a3d3-c97d-4511-b15e-d9ef4c6d9afc")
 	)
 	(no_connect
 		(at 194.31 118.11)
@@ -31561,6 +31573,10 @@
 	(no_connect
 		(at 77.47 91.44)
 		(uuid "420200e9-d875-46c8-9075-0b82162c5a11")
+	)
+	(no_connect
+		(at 194.31 92.71)
+		(uuid "44af9d4c-0017-4ed7-88d8-cb43b53f9da5")
 	)
 	(no_connect
 		(at 77.47 83.82)
@@ -31621,6 +31637,10 @@
 	(no_connect
 		(at 77.47 114.3)
 		(uuid "7561fa90-ea2b-4776-b10d-78dfef8d5fb6")
+	)
+	(no_connect
+		(at 194.31 90.17)
+		(uuid "757abd80-dc66-40cb-b32f-c6ed559b8b95")
 	)
 	(no_connect
 		(at 77.47 109.22)
@@ -35839,7 +35859,7 @@
 			)
 		)
 	)
-	(global_label "CSI_DATAP0"
+	(global_label "CSI_DATAN0"
 		(shape input)
 		(at 140.97 149.86 270)
 		(fields_autoplaced yes)
@@ -35851,7 +35871,7 @@
 		)
 		(uuid "b5831a07-622b-4159-9326-1e6f19e5fde6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 140.97 163.7914 90)
+			(at 140.97 163.8519 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
