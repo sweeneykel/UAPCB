@@ -39580,6 +39580,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Buck-Boost Converter"
+		(exclude_from_sim no)
+		(at 64.77 34.036 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+			)
+		)
+		(uuid "0a757e2b-b8f6-4adf-9ea6-9c2dd11c69b9")
+	)
 	(text "Battery"
 		(exclude_from_sim no)
 		(at 201.168 26.162 0)
@@ -39599,16 +39609,6 @@
 			)
 		)
 		(uuid "407b9c86-5edb-41d9-a773-09e3f1874cb4")
-	)
-	(text "Image Sensor"
-		(exclude_from_sim no)
-		(at 64.008 26.416 0)
-		(effects
-			(font
-				(size 1.905 1.905)
-			)
-		)
-		(uuid "87911f3d-7cb2-477c-b417-d0845beb05c0")
 	)
 	(text "Connected to PCB via wires. Battery located in back of device."
 		(exclude_from_sim no)
@@ -40369,7 +40369,7 @@
 		)
 	)
 	(global_label "GPIO_15"
-		(shape input)
+		(shape output)
 		(at 156.21 125.73 180)
 		(fields_autoplaced yes)
 		(effects
@@ -43074,7 +43074,7 @@
 	)
 	(sheet_instances
 		(path "/"
-			(page "4")
+			(page "3")
 		)
 	)
 )
