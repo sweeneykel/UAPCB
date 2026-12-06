@@ -5,6 +5,7 @@
 *-backups/
 _autosave-*
 fp-info-cache
+Block_diagram
 # Ignore editor local history
 .history/
 # KiCad temporary lock files
