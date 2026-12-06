@@ -29519,7 +29519,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "CH1976A"
+		(property "Value" "CH1974A"
 			(at 207.264 139.192 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29540,7 +29540,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "kicad-embed://CH1976A.pdf"
+		(property "Datasheet" "kicad-embed://CH1974A1.pdf"
 			(at 196.85 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -29573,7 +29573,7 @@
 				)
 			)
 		)
-		(property "Supplier_No" "CH1976A"
+		(property "Supplier_No" "CH1974A"
 			(at 196.85 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -29584,7 +29584,7 @@
 				)
 			)
 		)
-		(property "Mfg_No" "CH1976A"
+		(property "Mfg_No" "CH1974A"
 			(at 196.85 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -29595,7 +29595,7 @@
 				)
 			)
 		)
-		(property "Unit_Cost" "$10.52"
+		(property "Unit_Cost" "$6"
 			(at 196.85 138.43 0)
 			(hide yes)
 			(show_name no)
