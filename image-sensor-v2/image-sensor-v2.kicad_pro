@@ -580,7 +580,7 @@
           "show": true
         },
         {
-          "group_by": true,
+          "group_by": false,
           "label": "DNP",
           "name": "${DNP}",
           "show": false
@@ -589,37 +589,37 @@
           "group_by": true,
           "label": "Exclude from BOM",
           "name": "${EXCLUDE_FROM_BOM}",
-          "show": false
+          "show": true
         },
         {
           "group_by": true,
           "label": "Exclude from Board",
           "name": "${EXCLUDE_FROM_BOARD}",
-          "show": false
+          "show": true
         },
         {
-          "group_by": true,
+          "group_by": false,
           "label": "Exclude from Simulation",
           "name": "${EXCLUDE_FROM_SIM}",
           "show": false
         },
         {
-          "group_by": true,
+          "group_by": false,
           "label": "Exclude from Position Files",
           "name": "${EXCLUDE_FROM_POS_FILES}",
           "show": false
         },
         {
-          "group_by": true,
+          "group_by": false,
           "label": "Footprint",
           "name": "Footprint",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
           "label": "Datasheet",
           "name": "Datasheet",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
@@ -655,7 +655,7 @@
           "group_by": false,
           "label": "Unit_Cost",
           "name": "Unit_Cost",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
@@ -781,11 +781,6 @@
         "uuid": "814669ab-7bbe-4717-a911-afc723629c15"
       },
       {
-        "filename": "dc-dc_converter.kicad_sch",
-        "name": "MCU-components",
-        "uuid": "791d1cad-b51e-46dd-bcf7-6d7a8df12659"
-      },
-      {
         "filename": "rotary_encoder.kicad_sch",
         "name": "rotary_and_oled",
         "uuid": "54bd8d4f-0c23-42c5-a688-7b9de0994eba"
@@ -794,14 +789,9 @@
         "filename": "image_device.kicad_sch",
         "name": "img_sens-chip_and_pwr",
         "uuid": "c547b6f2-582a-49cc-9387-e71aea70b6ff"
-      },
-      {
-        "filename": "battery-3.3-stable-rail.kicad_sch",
-        "name": "MCU-power",
-        "uuid": "5d116f8e-7659-44dd-9445-a35e60e79b2f"
       }
     ],
-    "used_designators": "#PWR1-102,D1-3,U1-7,C1-110,R1-37,B1-3,SOG25664B2_M1,SW1-2,S1-3,L1-4,Q1-3,J1-12,MK1,BT1-2,E1,Y1-2,H1-3,H5-7,H9",
+    "used_designators": "#PWR1-110,D1-3,U1-7,C1-115,R1-41,B1-4,SOG25664B2_M1,SW1-3,S1-3,L1-4,Q1-3,J1-12,MK1,BT1-2,E1,Y1-3,H1-10,H13",
     "variants": []
   },
   "sheets": [
@@ -810,20 +800,12 @@
       "MCU-chip"
     ],
     [
-      "791d1cad-b51e-46dd-bcf7-6d7a8df12659",
-      "MCU-components"
-    ],
-    [
-      "5d116f8e-7659-44dd-9445-a35e60e79b2f",
-      "MCU-power"
+      "54bd8d4f-0c23-42c5-a688-7b9de0994eba",
+      "rotary_and_oled"
     ],
     [
       "c547b6f2-582a-49cc-9387-e71aea70b6ff",
       "img_sens-chip_and_pwr"
-    ],
-    [
-      "54bd8d4f-0c23-42c5-a688-7b9de0994eba",
-      "rotary_and_oled"
     ]
   ],
   "text_variables": {},
