@@ -1,5 +1,4 @@
-Custom PCB designed for class project me691 Advanced Product Design. PCB will be part of a Urine Analysis device.
 
-[EC999.0.A._electronics_assembly_block_diagram.pdf](https://github.com/user-attachments/files/36072822/EC999.0.A._electronics_assembly_block_diagram.pdf)
+<img width="782" height="436" alt="image" src="https://github.com/user-attachments/assets/c06e4fd4-c0b3-45aa-97eb-e434291b65c8" />
 
 
