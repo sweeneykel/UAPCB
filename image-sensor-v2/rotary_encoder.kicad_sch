@@ -5,8 +5,8 @@
 	(uuid "9f6ccc1e-1b7e-469e-9da9-d80519cdca4f")
 	(paper "B")
 	(title_block
-		(title "Urine Analysis PCB Design")
-		(date "2026-11-10")
+		(title "Part No: EC999.0.A")
+		(date "2026-12-08")
 		(rev "1.0")
 		(company "Rhea, Sarah, Peyton and Kelsey")
 	)
@@ -3860,6 +3860,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Rotary Encoder"
+			(at 231.14 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "46790bf8-89b1-4f56-a2a7-b8b957453128")
 		)
@@ -4073,6 +4084,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Resistor"
+			(at 82.55 25.4 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2b1a3093-cb29-49f1-a09d-739049cb394a")
 		)
@@ -4160,8 +4182,9 @@
 				)
 			)
 		)
-		(property "Supplier" ""
+		(property "Supplier" "Custom Part"
 			(at 133.35 62.23 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4172,6 +4195,7 @@
 		)
 		(property "Supplier_No" ""
 			(at 133.35 62.23 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4182,6 +4206,7 @@
 		)
 		(property "Mfg_No" ""
 			(at 133.35 62.23 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4192,6 +4217,18 @@
 		)
 		(property "Unit_Cost" ""
 			(at 133.35 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_BOM" "Rotary Encoder Connector to PCB"
+			(at 133.35 62.23 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4394,6 +4431,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Capacitor"
+			(at 44.45 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "45009cb9-2cb1-4606-8fba-af3e62847d7b")
 		)
@@ -4510,6 +4558,17 @@
 			)
 		)
 		(property "Unit_Cost" "$0.05442"
+			(at 151.13 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_BOM" "5 Position Rectangular Housing Connector Receptacle"
 			(at 151.13 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -4797,6 +4856,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "OLED Screen"
+			(at 189.23 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin ""
 			(uuid "46047f19-f5cc-468b-be54-aff706369b7d")
 		)
@@ -4997,6 +5067,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Capacitor"
+			(at 69.85 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b7d8b8e5-939a-4ddf-84b4-9ce7885cba39")
 		)
@@ -5176,6 +5257,17 @@
 			)
 		)
 		(property "Unit_Cost" "$0.00688"
+			(at 82.55 35.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_BOM" "Resistor"
 			(at 82.55 35.56 90)
 			(hide yes)
 			(show_name no)
@@ -5509,6 +5601,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Resistor"
+			(at 77.47 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5e039fa0-e8d5-4804-a4ea-13c07ba93023")
 		)
@@ -5777,6 +5880,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Resistor"
+			(at 52.07 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "32821d16-ee61-4db4-a236-c3367168676b")
 		)
@@ -5966,6 +6080,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Resistor"
+			(at 99.06 218.44 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "26981183-f8b2-4102-af42-b116e19c3971")
 		)
@@ -6081,7 +6206,18 @@
 				)
 			)
 		)
-		(property "Unit_Cost" "$0.15940"
+		(property "Unit_Cost" "$0.07546"
+			(at 90.17 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_BOM" "Connector Header Through Hole 5 position"
 			(at 90.17 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -6290,6 +6426,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Resistor"
+			(at 63.5 66.04 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "13ea6aa4-6c07-4836-8478-a1e9f069488d")
 		)
@@ -6479,6 +6626,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Resistor"
+			(at 74.93 50.8 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "43aa062b-f11b-48ea-93ac-03ba238d5fa9")
 		)
@@ -6658,6 +6816,17 @@
 			)
 		)
 		(property "Unit_Cost" "$0.00688"
+			(at 81.28 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_BOM" "Resistor"
 			(at 81.28 45.72 90)
 			(hide yes)
 			(show_name no)
@@ -6858,6 +7027,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Rocker Switch"
+			(at 118.11 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "df70d9bb-701a-438f-ba79-8ee024933d8a")
 		)
@@ -6945,8 +7125,9 @@
 				)
 			)
 		)
-		(property "Supplier" ""
+		(property "Supplier" "Custom Part"
 			(at 133.35 48.26 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6957,6 +7138,7 @@
 		)
 		(property "Supplier_No" ""
 			(at 133.35 48.26 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6967,6 +7149,7 @@
 		)
 		(property "Mfg_No" ""
 			(at 133.35 48.26 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6977,6 +7160,18 @@
 		)
 		(property "Unit_Cost" ""
 			(at 133.35 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_BOM" "Rotary Encoder Connector to PCB"
+			(at 133.35 48.26 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7251,6 +7446,17 @@
 			)
 		)
 		(property "Unit_Cost" "$0.00688"
+			(at 82.55 30.48 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_BOM" "Resistor"
 			(at 82.55 30.48 90)
 			(hide yes)
 			(show_name no)

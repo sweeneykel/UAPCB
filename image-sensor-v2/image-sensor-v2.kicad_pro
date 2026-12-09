@@ -557,12 +557,6 @@
       "fields_ordered": [
         {
           "group_by": false,
-          "label": "Description",
-          "name": "Description",
-          "show": true
-        },
-        {
-          "group_by": false,
           "label": "Reference",
           "name": "Reference",
           "show": true
@@ -571,6 +565,12 @@
           "group_by": false,
           "label": "Qty",
           "name": "${QUANTITY}",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Description_BOM",
+          "name": "Description_BOM",
           "show": true
         },
         {
@@ -584,18 +584,6 @@
           "label": "DNP",
           "name": "${DNP}",
           "show": false
-        },
-        {
-          "group_by": true,
-          "label": "Exclude from BOM",
-          "name": "${EXCLUDE_FROM_BOM}",
-          "show": true
-        },
-        {
-          "group_by": true,
-          "label": "Exclude from Board",
-          "name": "${EXCLUDE_FROM_BOARD}",
-          "show": true
         },
         {
           "group_by": false,
@@ -658,6 +646,24 @@
           "show": true
         },
         {
+          "group_by": true,
+          "label": "Exclude from BOM",
+          "name": "${EXCLUDE_FROM_BOM}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Exclude from Board",
+          "name": "${EXCLUDE_FROM_BOARD}",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": true
+        },
+        {
           "group_by": false,
           "label": "MfgNo",
           "name": "MfgNo",
@@ -717,7 +723,7 @@
       "include_excluded_from_bom": true,
       "name": "",
       "sort_asc": true,
-      "sort_field": "Footprint"
+      "sort_field": "Description_BOM"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
@@ -789,9 +795,14 @@
         "filename": "image_device.kicad_sch",
         "name": "img_sens-chip_and_pwr",
         "uuid": "c547b6f2-582a-49cc-9387-e71aea70b6ff"
+      },
+      {
+        "filename": "bom.kicad_sch",
+        "name": "BOM",
+        "uuid": "7bfbee93-9ed3-434b-88c8-5067fc222f1a"
       }
     ],
-    "used_designators": "#PWR1-110,D1-3,U1-7,C1-115,R1-41,B1-4,SOG25664B2_M1,SW1-3,S1-3,L1-4,Q1-3,J1-12,MK1,BT1-2,E1,Y1-3,H1-10,H13",
+    "used_designators": "D1-3,#PWR1-110,U1-7,C1-115,B1-4,R1-41,SW1-3,SOG25664B2_M1,S1-3,L1-4,Q1-3,J1-12,MK1,BT1-2,E1,Y1-3,H1-10,H13",
     "variants": []
   },
   "sheets": [
@@ -806,6 +817,10 @@
     [
       "c547b6f2-582a-49cc-9387-e71aea70b6ff",
       "img_sens-chip_and_pwr"
+    ],
+    [
+      "7bfbee93-9ed3-434b-88c8-5067fc222f1a",
+      "BOM"
     ]
   ],
   "text_variables": {},

@@ -5,8 +5,8 @@
 	(uuid "814669ab-7bbe-4717-a911-afc723629c15")
 	(paper "B")
 	(title_block
-		(title "Urine Analysis PCB Design")
-		(date "2026-11-10")
+		(title "Part No: EC999.0.A")
+		(date "2026-12-08")
 		(rev "1.0")
 		(company "Rhea, Sarah, Peyton and Kelsey")
 	)
@@ -32632,10 +32632,6 @@
 		(uuid "b9c73f68-87ee-4920-bf00-5a2c9386611a")
 	)
 	(no_connect
-		(at 148.59 162.56)
-		(uuid "ba5be544-9859-4937-be52-c6e055653a7e")
-	)
-	(no_connect
 		(at 232.41 109.22)
 		(uuid "bb425d5f-a6a0-4034-9750-c09f3922f66b")
 	)
@@ -33856,6 +33852,16 @@
 			(type default)
 		)
 		(uuid "90fd7438-c358-4f08-8d96-a640c146fd27")
+	)
+	(wire
+		(pts
+			(xy 140.97 162.56) (xy 148.59 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92b4389c-f073-475a-aa27-51aaf63d1738")
 	)
 	(wire
 		(pts
@@ -35417,6 +35423,30 @@
 			)
 		)
 	)
+	(global_label "GPIO_16"
+		(shape output)
+		(at 140.97 162.56 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "89458d0d-56b3-4d2c-af62-872ee8129011")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 130.1229 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "XTAL_N"
 		(shape bidirectional)
 		(at 186.69 83.82 90)
@@ -36289,6 +36319,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Capacitor"
+			(at 276.86 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "73549855-fbc7-4a50-80f2-58fb0fdcf7df")
 		)
@@ -36470,6 +36511,17 @@
 			)
 		)
 		(property "Unit_Cost" " $0.29222"
+			(at 256.54 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_BOM" "Capacitor"
 			(at 256.54 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -36748,6 +36800,17 @@
 			)
 		)
 		(property "Detailed Description" ""
+			(at 205.74 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_BOM" "MCU"
 			(at 205.74 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -37648,6 +37711,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Capacitor"
+			(at 314.96 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f4fbc52d-0d7b-40a5-9f73-45c90ae93673")
 		)
@@ -37995,6 +38069,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Capacitor"
+			(at 148.59 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8b83fa9f-337d-410a-8168-c0f661858c7f")
 		)
@@ -38174,6 +38259,17 @@
 			)
 		)
 		(property "Unit_Cost" "$0.00688"
+			(at 143.51 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_BOM" "Resistor"
 			(at 143.51 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -38441,6 +38537,17 @@
 			)
 		)
 		(property "Unit_Cost" "$0.00706"
+			(at 59.69 35.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_BOM" "Resistor"
 			(at 59.69 35.56 90)
 			(hide yes)
 			(show_name no)
@@ -38720,6 +38827,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Capacitor"
+			(at 283.21 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a4923cb2-f4d0-4e5c-b812-46a73ea8bd32")
 		)
@@ -38912,6 +39030,17 @@
 			)
 		)
 		(property "Additional Notes" "Selected 3 for starting stray capacitance of PCB to get 18pF for each capacitor. Update after testing."
+			(at 82.55 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_BOM" "40 MHz Crystal "
 			(at 82.55 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -39117,6 +39246,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Resistor"
+			(at 191.77 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "61105021-65dd-48f0-bc82-dafb6d60a06c")
 		)
@@ -39298,6 +39438,17 @@
 			)
 		)
 		(property "Unit_Cost" " $0.29222"
+			(at 114.3 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_BOM" "Capacitor"
 			(at 114.3 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -40043,6 +40194,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Resistor"
+			(at 114.3 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2ef5c1fb-3edf-4136-95c5-794aae47fc42")
 		)
@@ -40468,6 +40630,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Capacitor"
+			(at 231.14 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "eede595d-8c49-4129-99d9-e0e20199676b")
 		)
@@ -40659,6 +40832,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Capacitor"
+			(at 114.3 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "91320012-6237-4770-82d8-ab6c8c061e4c")
 		)
@@ -40838,6 +41022,17 @@
 			)
 		)
 		(property "Unit_Cost" "$0.00706"
+			(at 59.69 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_BOM" "Resistor"
 			(at 59.69 45.72 90)
 			(hide yes)
 			(show_name no)
@@ -41039,6 +41234,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Capacitor"
+			(at 353.06 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9e4f6a84-971a-42c7-bf78-a5f353c65a92")
 		)
@@ -41230,6 +41436,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Capacitor"
+			(at 309.88 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "de82ce48-e02d-4ea8-9cfa-be8d351e1d0a")
 		)
@@ -41409,6 +41626,17 @@
 			)
 		)
 		(property "Unit_Cost" "$0.00706"
+			(at 184.15 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_BOM" "Resistor"
 			(at 184.15 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -41766,6 +41994,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Capacitor"
+			(at 312.42 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "27afa7bd-ecf9-47df-9dd8-11b947fab80b")
 		)
@@ -42033,6 +42272,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Resistor"
+			(at 287.02 181.61 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6ebffa43-be5c-419b-911c-2ed3b8b777c8")
 		)
@@ -42213,6 +42463,17 @@
 		)
 		(property "Unit_Cost" " $0.03585"
 			(at 373.38 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_BOM" "Inductor"
+			(at 373.38 48.26 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42480,6 +42741,17 @@
 			)
 		)
 		(property "Detailed Description" ""
+			(at 340.36 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_BOM" "Buck Switching Regulator"
 			(at 340.36 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -42768,6 +43040,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Capacitor"
+			(at 143.51 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "988fe99e-ee6c-4035-b42b-5857a906f63c")
 		)
@@ -43027,6 +43310,17 @@
 			)
 		)
 		(property "Unit_Cost" " $0.29222"
+			(at 133.35 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_BOM" "Capacitor"
 			(at 133.35 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -43306,6 +43600,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Capacitor"
+			(at 308.61 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f5126253-eab8-446b-b6dd-2ee6b533bc54")
 		)
@@ -43487,6 +43792,17 @@
 			)
 		)
 		(property "Detailed Description" ""
+			(at 66.04 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_BOM" "32MBIT Flash"
 			(at 66.04 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -43862,6 +44178,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Capacitor"
+			(at 332.74 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "02495805-23d3-4d56-9b45-d968649bdbc4")
 		)
@@ -44043,6 +44370,17 @@
 			)
 		)
 		(property "Unit_Cost" "$0.17014"
+			(at 262.89 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_BOM" "Capacitor"
 			(at 262.89 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -44244,6 +44582,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Capacitor"
+			(at 115.57 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fdf1092e-99c7-42a3-a0a1-e65343416cd1")
 		)
@@ -44423,6 +44772,17 @@
 			)
 		)
 		(property "Unit_Cost" "$0.00706"
+			(at 269.24 213.36 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_BOM" "Resistor"
 			(at 269.24 213.36 90)
 			(hide yes)
 			(show_name no)
@@ -44780,6 +45140,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Capacitor"
+			(at 71.12 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9cb2730a-3d32-4ac4-944a-7e4a9ab13c2a")
 		)
@@ -44959,6 +45330,17 @@
 			)
 		)
 		(property "Unit_Cost" "$0.00706"
+			(at 186.69 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_BOM" "Resistor"
 			(at 186.69 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -45316,6 +45698,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Capacitor"
+			(at 384.81 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b61195fa-0dd7-4d8b-ac8c-d7cbb182510d")
 		)
@@ -45663,6 +46056,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Capacitor"
+			(at 342.9 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9a3c6b6b-8547-4ed7-83de-4dbe515b76d5")
 		)
@@ -45842,6 +46246,17 @@
 			)
 		)
 		(property "Unit_Cost" " $0.01288"
+			(at 379.73 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_BOM" "Resistor"
 			(at 379.73 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -46121,6 +46536,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Capacitor"
+			(at 298.45 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e7bbda9e-1bd1-4e94-8db8-e5f9ebd9888d")
 		)
@@ -46312,6 +46738,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Capacitor"
+			(at 392.43 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "046c2d07-0a28-4c5c-bc20-039c7e1cf209")
 		)
@@ -46493,6 +46930,17 @@
 			)
 		)
 		(property "Unit_Cost" " $0.10936"
+			(at 317.5 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_BOM" "Capacitor"
 			(at 317.5 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -46772,6 +47220,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Capacitor"
+			(at 318.77 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e48f1bc8-55a1-4983-a25f-4342e0e9fa23")
 		)
@@ -46953,6 +47412,17 @@
 			)
 		)
 		(property "Unit_Cost" " $0.29222"
+			(at 135.89 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_BOM" "Capacitor"
 			(at 135.89 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -47154,6 +47624,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Capacitor"
+			(at 224.79 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "dc8856fb-6b3e-4817-ac71-4c1118fb1064")
 		)
@@ -47335,6 +47816,17 @@
 			)
 		)
 		(property "Unit_Cost" " $0.29222"
+			(at 278.13 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_BOM" "Capacitor"
 			(at 278.13 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -47614,6 +48106,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Capacitor"
+			(at 237.49 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6fdd9340-10d5-41c2-82c9-72ad0c5ce6af")
 		)
@@ -47883,6 +48386,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Capacitor"
+			(at 250.19 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5b6dd3f2-d636-4cc9-b38b-9f9f9140f311")
 		)
@@ -48064,6 +48578,17 @@
 			)
 		)
 		(property "Unit_Cost" " $0.29222"
+			(at 121.92 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_BOM" "Capacitor"
 			(at 121.92 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -48265,6 +48790,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Capacitor"
+			(at 285.75 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1586513b-af0d-4d2a-bafb-d36447338e81")
 		)
@@ -48444,6 +48980,17 @@
 			)
 		)
 		(property "Unit_Cost" "$0.00688"
+			(at 227.33 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_BOM" "Resistor"
 			(at 227.33 212.09 0)
 			(hide yes)
 			(show_name no)
@@ -48645,6 +49192,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Capacitor"
+			(at 280.67 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8b39830c-01db-4ef2-bba7-5e5a5558a9a0")
 		)
@@ -48826,6 +49384,17 @@
 			)
 		)
 		(property "Unit_Cost" " $0.29222"
+			(at 270.51 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_BOM" "Capacitor"
 			(at 270.51 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -49181,6 +49750,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Resistor"
+			(at 379.73 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f2bb5450-8c5e-4bb4-ae77-472d43d98a02")
 		)
@@ -49372,6 +49952,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Capacitor"
+			(at 64.77 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0571038b-f37b-4d6a-8de0-fc9e4f4ea16e")
 		)
@@ -49551,6 +50142,17 @@
 			)
 		)
 		(property "Unit_Cost" "$0.00706"
+			(at 121.92 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_BOM" "Resistor"
 			(at 121.92 85.09 90)
 			(hide yes)
 			(show_name no)
@@ -49752,6 +50354,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Capacitor"
+			(at 154.94 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "85f2c689-4114-488d-9beb-364d5d5a9827")
 		)
@@ -49943,6 +50556,17 @@
 				)
 			)
 		)
+		(property "Description_BOM" "Capacitor"
+			(at 127 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3fd3823b-9b60-4ef1-8b46-c305ef34bc8b")
 		)
@@ -50124,6 +50748,17 @@
 			)
 		)
 		(property "Unit_Cost" " $0.29222"
+			(at 120.65 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description_BOM" "Capacitor"
 			(at 120.65 193.04 0)
 			(hide yes)
 			(show_name no)
